@@ -66,3 +66,8 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
 });
+
+function openQRSection() {
+  alert("QR Cards section is opening soon!");
+}
+
