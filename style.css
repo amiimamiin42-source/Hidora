@@ -1,1 +1,143 @@
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  color: #17233d;
+}
+
+.header {
+  background: #101c35;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span,
+.hero h1 span {
+  color: #d9ad52;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #101c35, #203b65);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.tagline {
+  color: #e4bd69;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 7vw, 52px);
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.intro {
+  max-width: 550px;
+  margin: 0 auto 30px;
+  color: #e1e5ee;
+  line-height: 1.8;
+}
+
+.primary-button,
+button {
+  display: inline-block;
+  background: #d9ad52;
+  color: #101c35;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.login-section {
+  background: white;
+  max-width: 480px;
+  margin: 35px auto;
+  padding: 30px 24px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px #101c3510;
+}
+
+.login-section h2 {
+  color: #101c35;
+  margin-bottom: 12px;
+}
+
+.login-section p {
+  color: #68738a;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+form label {
+  display: block;
+  margin: 15px 0 7px;
+  font-weight: bold;
+}
+
+form input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d5d9e2;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+form button {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.login-section a {
+  color: #a67a24;
+}
+
+footer {
+  background: #101c35;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+
