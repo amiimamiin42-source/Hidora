@@ -11,14 +11,15 @@ html {
 
 body {
   font-family: Arial, sans-serif;
-  background: #f5f6fa;
+  background: #f6f7fa;
   color: #17233d;
+  line-height: 1.6;
 }
 
 .header {
   background: #101c35;
   color: white;
-  padding: 20px 6%;
+  padding: 18px 6%;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -31,50 +32,61 @@ body {
   font-size: 28px;
   font-weight: bold;
   text-decoration: none;
+  letter-spacing: 2px;
 }
 
-.logo span,
-.hero h1 span {
+.logo span {
   color: #d9ad52;
 }
 
-nav {
+.header-actions {
   display: flex;
-  gap: 18px;
-  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
 }
 
-nav a {
+#language {
+  background: #203452;
   color: white;
+  border: 1px solid #d9ad52;
+  border-radius: 6px;
+  padding: 9px;
+}
+
+.nav-login {
+  color: #e7c477;
   text-decoration: none;
-  font-size: 14px;
+  font-weight: bold;
 }
 
 .hero {
-  background: linear-gradient(135deg, #101c35, #203b65);
+  background: linear-gradient(135deg, #101c35, #25466d);
   color: white;
   text-align: center;
   padding: 85px 20px;
 }
 
 .tagline {
-  color: #e4bd69;
+  color: #e7c477;
   letter-spacing: 3px;
   font-size: 12px;
   margin-bottom: 20px;
 }
 
 .hero h1 {
-  font-size: clamp(32px, 7vw, 52px);
+  font-size: clamp(32px, 7vw, 54px);
   line-height: 1.25;
   margin-bottom: 20px;
 }
 
+.hero h1 span {
+  color: #e2b958;
+}
+
 .intro {
-  max-width: 550px;
+  max-width: 580px;
   margin: 0 auto 30px;
   color: #e1e5ee;
-  line-height: 1.8;
 }
 
 .primary-button,
@@ -82,7 +94,7 @@ button {
   display: inline-block;
   background: #d9ad52;
   color: #101c35;
-  padding: 14px 28px;
+  padding: 13px 25px;
   border: none;
   border-radius: 7px;
   font-weight: bold;
@@ -90,24 +102,71 @@ button {
   cursor: pointer;
 }
 
-.login-section {
+.features,
+.dashboard-links {
+  padding: 55px 6%;
+  text-align: center;
+}
+
+.features h2,
+.dashboard-links h2 {
+  color: #101c35;
+  margin-bottom: 25px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.feature-card {
   background: white;
-  max-width: 480px;
-  margin: 35px auto;
-  padding: 30px 24px;
+  padding: 25px;
   border-radius: 12px;
+  box-shadow: 0 5px 20px #101c3510;
+}
+
+.feature-card h3 {
+  color: #a77c2b;
+  margin-bottom: 10px;
+}
+
+.account-section {
+  padding: 30px 15px;
+}
+
+.account-card {
+  background: white;
+  max-width: 460px;
+  margin: auto;
+  padding: 30px 24px;
+  border-radius: 13px;
   box-shadow: 0 5px 25px #101c3510;
 }
 
-.login-section h2 {
+.account-card h2 {
   color: #101c35;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
-.login-section p {
+.account-card p {
   color: #68738a;
-  margin-bottom: 20px;
-  line-height: 1.6;
+  margin: 15px 0;
+}
+
+.google-button {
+  width: 100%;
+  background: white;
+  color: #25324a;
+  border: 1px solid #d5d9e2;
+  margin: 15px 0;
+}
+
+.separator {
+  text-align: center;
+  color: #8a93a4;
+  margin: 15px 0;
 }
 
 form label {
@@ -126,11 +185,36 @@ form input {
 
 form button {
   width: 100%;
-  margin-top: 22px;
+  margin-top: 20px;
 }
 
-.login-section a {
-  color: #a67a24;
+.account-card a {
+  color: #a77c2b;
+}
+
+.guest-section {
+  background: #eaeef5;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.guest-section h2 {
+  color: #101c35;
+  margin-bottom: 12px;
+}
+
+.guest-section p {
+  margin-bottom: 25px;
+}
+
+.dashboard-links a {
+  display: inline-block;
+  margin: 8px;
+  padding: 12px 18px;
+  background: #101c35;
+  color: white;
+  border-radius: 7px;
+  text-decoration: none;
 }
 
 footer {
@@ -138,6 +222,18 @@ footer {
   color: white;
   text-align: center;
   padding: 25px;
-  margin-top: 40px;
 }
 
+@media (max-width: 480px) {
+  .header {
+    padding: 15px 5%;
+  }
+
+  .hero {
+    padding: 65px 18px;
+  }
+
+  .tagline {
+    letter-spacing: 1px;
+  }
+}
