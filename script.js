@@ -1,9 +1,8 @@
 
-// HIDORA - Website functionality
+// MAANSOOR - Website functionality
 
 document.addEventListener("DOMContentLoaded", function () {
 
-  // 1. English and Somali language switch
   const languageSelect = document.getElementById("language");
 
   function changeLanguage(language) {
@@ -16,11 +15,13 @@ document.addEventListener("DOMContentLoaded", function () {
           : element.dataset.en;
     });
 
-    localStorage.setItem("hidoraLanguage", language);
+    localStorage.setItem("maansoorLanguage", language);
   }
 
   if (languageSelect) {
-    const savedLanguage = localStorage.getItem("hidoraLanguage") || "en";
+    const savedLanguage =
+      localStorage.getItem("maansoorLanguage") || "en";
+
     languageSelect.value = savedLanguage;
     changeLanguage(savedLanguage);
 
@@ -29,29 +30,26 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // 2. Email login - authentication will be connected later
   const loginForm = document.getElementById("loginForm");
 
   if (loginForm) {
     loginForm.addEventListener("submit", function (event) {
       event.preventDefault();
-      alert("HIDORA login will be activated after secure authentication is connected.");
+      alert("MAANSOOR login will be activated after secure authentication is connected.");
     });
   }
 
-  // 3. Account registration - database will be connected later
   const registerForm = document.getElementById("registerForm");
 
   if (registerForm) {
     registerForm.addEventListener("submit", function (event) {
       event.preventDefault();
-      alert("HIDORA registration will be activated after database setup.");
+      alert("MAANSOOR registration will be activated after database setup.");
     });
   }
 
-  // 4. Google sign-in placeholders
   function googleNotice() {
-    alert("Google sign-in will be activated after we configure Supabase and Google OAuth.");
+    alert("Google sign-in will be activated after Supabase and Google OAuth setup.");
   }
 
   const googleLogin = document.getElementById("googleLogin");
@@ -68,6 +66,5 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 function openQRSection() {
-  alert("QR Cards section is opening soon!");
+  alert("MAANSOOR QR Cards section is opening soon!");
 }
-
