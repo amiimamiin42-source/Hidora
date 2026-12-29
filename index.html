@@ -4,148 +4,231 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101c35">
+  <meta name="theme-color" content="#07152b">
   <title>MAANSOOR | Scan and get money</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header class="header">
-  <a class="logo" href="#home">
-  <img src="maansoor-logo.png" alt="MAANSOOR Logo">
-</a>
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <img src="maansoor-logo.png" alt="MAANSOOR Logo">
+  </a>
+
+  <nav class="main-nav">
+    <a href="#home" data-en="Home" data-so="Bogga Hore">Home</a>
+    <a href="#services" data-en="Services" data-so="Adeegyada">Services</a>
+    <a href="#about" data-en="About Us" data-so="Nagu Saabsan">About Us</a>
+  </nav>
 
   <div class="header-actions">
-    <select id="language" aria-label="Select language">
+    <select id="language" aria-label="Choose language">
       <option value="en">English</option>
       <option value="so">Soomaali</option>
     </select>
-    <a href="#login" class="nav-login" data-en="Sign in" data-so="Gal">Sign in</a>
+    <a href="#login" class="btn btn-outline"
+       data-en="Sign In" data-so="Gal Akoonka">Sign In</a>
   </div>
 </header>
 
 <main>
-  <section class="hero" id="home">
-    <p class="tagline" data-en="DIGITAL WEDDING & EVENT GIFTS"
-       data-so="HADIYADAHA AROOSKA IYO XAFALADAHA">DIGITAL WEDDING & EVENT GIFTS</p>
 
-    <h1 data-en="Celebrate Together. Give with HIDORA."
-        data-so="Wada Dabaaldega. Hadiyad ku Bixi HIDORA.">
-      Celebrate Together.<br><span>Give with HIDORA.</span>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">MAANSOOR DIGITAL GIFT PLATFORM</span>
+
+    <h1 data-en="Scan and get money."
+        data-so="Sawir QR-ka, hel lacagtaada.">
+      Scan and get money.
     </h1>
 
-    <p class="intro"
-       data-en="Manage wedding gifts, guests and digital invitations in one simple platform."
-       data-so="Maamul hadiyadaha arooska, martida iyo casuumadaha dijitaalka ah hal meel.">
-      Manage wedding gifts, guests and digital invitations in one simple platform.
+    <p data-en="A smarter way to manage wedding gifts, event invitations and guest payments."
+       data-so="Hab casri ah oo lagu maareeyo hadiyadaha aroosyada, casuumadaha iyo lacagaha martida.">
+      A smarter way to manage wedding gifts, event invitations and guest payments.
     </p>
 
-    <a class="primary-button" href="#register"
-       data-en="Create an account" data-so="Sameyso akoon">
-       Create an account
-    </a>
-  </section>
+    <div class="hero-actions">
+      <a href="#register" class="btn btn-gold"
+         data-en="Get Started" data-so="Bilow Hadda">Get Started</a>
 
-  <section class="features">
+      <a href="guest.html" class="btn btn-outline"
+         data-en="Guest Portal" data-so="Bogga Martida">Guest Portal</a>
+    </div>
+
+    <div class="hero-note">
+      <span>✓</span> Digital invitations
+      <span>✓</span> QR gift cards
+      <span>✓</span> Easy management
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="qr-display">
+      <div class="qr-symbol">▦</div>
+      <h3>MAANSOOR</h3>
+      <p>Scan and get money</p>
+      <span class="qr-caption">YOUR DIGITAL GIFT CARD</span>
+    </div>
+    <div class="gold-circle"></div>
+  </div>
+</section>
+
+<section class="services section" id="services">
+  <div class="section-heading">
+    <span class="eyebrow">OUR PLATFORM</span>
     <h2 data-en="Everything in one place"
-        data-so="Wax walba hal meel">Everything in one place</h2>
-
-    <div class="feature-grid">
-      <article class="feature-card">
-        <h3 data-en="Event Management" data-so="Maamulka Xafladaha">Event Management</h3>
-        <p data-en="Create and manage your wedding events."
-           data-so="Samee oo maamul xafladaha arooska.">Create and manage your wedding events.</p>
-      </article>
-      <article class="feature-card">
-        <h3 data-en="Digital Invitations" data-so="Casuumado Dijitaal ah">Digital Invitations</h3>
-        <p data-en="Give every guest a unique QR invitation."
-           data-so="Marti kasta sii QR u gaar ah.">Give every guest a unique QR invitation.</p>
-      </article>
-      <article class="feature-card">
-        <h3 data-en="Gift Management" data-so="Maamulka Hadiyadaha">Gift Management</h3>
-        <p data-en="Track gift allocations and transactions."
-           data-so="La soco hadiyadaha iyo macaamilada.">Track gift allocations and transactions.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="account-section" id="login">
-    <div class="account-card">
-      <h2 data-en="Welcome Back" data-so="Soo Dhawoow">Welcome Back</h2>
-      <p data-en="Sign in to your HIDORA account."
-         data-so="Gal akoonkaaga HIDORA.">Sign in to your HIDORA account.</p>
-
-      <button type="button" id="googleLogin" class="google-button">
-        G &nbsp; Continue with Google
-      </button>
-
-      <div class="separator">OR</div>
-
-      <form id="loginForm">
-        <label for="email" data-en="Email address" data-so="Email-kaaga">Email address</label>
-        <input id="email" type="email" placeholder="Email address" required>
-
-        <label for="password" data-en="Password" data-so="Furaha sirta">Password</label>
-        <input id="password" type="password" placeholder="Password" required>
-
-        <button type="submit" class="primary-button"
-          data-en="Sign In" data-so="Gal">Sign In</button>
-      </form>
-
-      <p><span data-en="Don't have an account?" data-so="Akoon ma lihid?">Don't have an account?</span>
-        <a href="#register" data-en="Sign up" data-so="Is diiwaangeli">Sign up</a>
-      </p>
-    </div>
-  </section>
-
-  <section class="account-section" id="register">
-    <div class="account-card">
-      <h2 data-en="Create Your Account" data-so="Sameyso Akoon">Create Your Account</h2>
-
-      <button type="button" id="googleRegister" class="google-button">
-        G &nbsp; Sign up with Google
-      </button>
-
-      <div class="separator">OR</div>
-
-      <form id="registerForm">
-        <label for="name" data-en="Full name" data-so="Magaca oo buuxa">Full name</label>
-        <input id="name" type="text" placeholder="Full name" required>
-
-        <label for="regEmail" data-en="Email address" data-so="Email-kaaga">Email address</label>
-        <input id="regEmail" type="email" placeholder="Email address" required>
-
-        <label for="regPassword" data-en="Password" data-so="Furaha sirta">Password</label>
-        <input id="regPassword" type="password" minlength="8"
-          placeholder="At least 8 characters" required>
-
-        <button type="submit" class="primary-button"
-          data-en="Create Account" data-so="Sameyso Akoon">Create Account</button>
-      </form>
-    </div>
-  </section>
-
-  <section class="guest-section" id="guest">
-    <h2 data-en="Are you a wedding guest?" data-so="Ma tahay marti aroos?">
-      Are you a wedding guest?
+        data-so="Dhammaan adeegyada hal meel">
+      Everything in one place
     </h2>
-    <p data-en="Scan your HIDORA invitation QR code to access your gift."
-       data-so="Sawir QR-ka casuumadaada HIDORA si aad u hesho hadiyaddaada.">
-      Scan your HIDORA invitation QR code to access your gift.
-    </p>
-    <a href="guest.html" class="primary-button"
-       data-en="Guest Access" data-so="Gelitaanka Martida">Guest Access</a>
-  </section>
+  </div>
 
-  <section class="dashboard-links">
-    <h2 data-en="Platform Access" data-so="Gelitaanka Platform-ka">Platform Access</h2>
-    <a href="dashboard.html">Customer Dashboard</a>
-    <a href="admin.html">HIDORA Admin</a>
-  </section>
+  <div class="service-grid">
+
+    <article class="service-card">
+      <div class="service-icon">🎉</div>
+      <h3 data-en="Event Management" data-so="Maamulka Xafladaha">Event Management</h3>
+      <p data-en="Create and manage your wedding and events."
+         data-so="Abuur oo maamul aroosyadaada iyo xafladahaaga.">
+        Create and manage your wedding and events.
+      </p>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">▦</div>
+      <h3 data-en="QR Gift Cards" data-so="Kaarka Hadiyadda QR">QR Gift Cards</h3>
+      <p data-en="Create individual QR cards for every guest."
+         data-so="Marti kasta u samee kaar QR gaar ah.">
+        Create individual QR cards for every guest.
+      </p>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">💳</div>
+      <h3 data-en="Gift Payments" data-so="Lacagaha Hadiyadaha">Gift Payments</h3>
+      <p data-en="Manage gift amounts and payment records."
+         data-so="Maamul lacagaha hadiyadaha iyo diiwaannada lacag-bixinta.">
+        Manage gift amounts and payment records.
+      </p>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">👥</div>
+      <h3 data-en="Guest Management" data-so="Maamulka Martida">Guest Management</h3>
+      <p data-en="Organize your guest list and invitations."
+         data-so="Diyaari liiska martidaada iyo casuumadaha.">
+        Organize your guest list and invitations.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <div class="about-content">
+    <span class="eyebrow">ABOUT MAANSOOR</span>
+    <h2 data-en="Making digital gifting easier"
+        data-so="Hadiyadaha dijitaalka ah oo fudud">
+      Making digital gifting easier
+    </h2>
+    <p data-en="MAANSOOR is designed to help event organizers manage guests, digital gift cards and gift distribution in one platform."
+       data-so="MAANSOOR waxaa loo sameeyay inuu ka caawiyo qabanqaabiyeyaasha xafladaha maamulka martida, kaararka hadiyadaha iyo qaybinta lacagaha hal nidaam.">
+      MAANSOOR is designed to help event organizers manage guests, digital gift cards and gift distribution in one platform.
+    </p>
+  </div>
+</section>
+
+<section class="account-section section" id="login">
+  <div class="account-card">
+    <span class="eyebrow">WELCOME BACK</span>
+    <h2 data-en="Sign in to MAANSOOR"
+        data-so="Gal akoonkaaga MAANSOOR">
+      Sign in to MAANSOOR
+    </h2>
+
+    <form id="loginForm">
+      <label>Email Address</label>
+      <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+      <label>Password</label>
+      <input type="password" id="loginPassword" placeholder="Enter password" required>
+
+      <button class="btn btn-gold full-width" type="submit">Sign In</button>
+    </form>
+
+    <div class="separator">OR</div>
+
+    <button type="button" class="google-btn" id="googleLogin">
+      Continue with Google
+    </button>
+
+    <p class="account-switch">
+      Don't have an account?
+      <a href="#register">Create account</a>
+    </p>
+  </div>
+
+  <div class="account-card" id="register">
+    <span class="eyebrow">JOIN MAANSOOR</span>
+    <h2 data-en="Create your account"
+        data-so="Sameyso akoonkaaga">
+      Create your account
+    </h2>
+
+    <form id="registerForm">
+      <label>Full Name</label>
+      <input type="text" id="registerName" placeholder="Enter your name" required>
+
+      <label>Email Address</label>
+      <input type="email" id="registerEmail" placeholder="Enter your email" required>
+
+      <label>Password</label>
+      <input type="password" id="registerPassword" placeholder="Create password" required>
+
+      <button class="btn btn-gold full-width" type="submit">Create Account</button>
+    </form>
+
+    <div class="separator">OR</div>
+
+    <button type="button" class="google-btn" id="googleRegister">
+      Sign up with Google
+    </button>
+  </div>
+</section>
+
+<section class="portals section">
+  <div class="section-heading">
+    <span class="eyebrow">MAANSOOR ACCESS</span>
+    <h2>Choose Your Portal</h2>
+  </div>
+
+  <div class="portal-grid">
+    <a href="dashboard.html" class="portal-card">
+      <span>👤</span>
+      <h3>Customer Dashboard</h3>
+      <p>Manage your events and guest QR cards.</p>
+    </a>
+
+    <a href="admin.html" class="portal-card">
+      <span>⚙️</span>
+      <h3>Admin Dashboard</h3>
+      <p>Manage the MAANSOOR platform.</p>
+    </a>
+
+    <a href="guest.html" class="portal-card">
+      <span>▦</span>
+      <h3>Guest Portal</h3>
+      <p>Enter your number and access your gift.</p>
+    </a>
+  </div>
+</section>
+
 </main>
 
-<footer>
-  <p>© 2026 HIDORA. All rights reserved.</p>
+<footer class="footer">
+  <img src="maansoor-logo.png" alt="MAANSOOR" class="footer-logo">
+  <p>Scan and get money.</p>
+  <p>© 2026 MAANSOOR. All rights reserved.</p>
 </footer>
 
 <script src="script.js"></script>
